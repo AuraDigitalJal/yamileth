@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "studioVersion": "1.4.32",
+  "optimizer": {
+    "engine": "Aura Digital v5.6.4",
+    "profileKB": 500,
+    "exactAura500": true
+  },
+  "appearance": {
+    "style": "signature",
+    "coverStyle": "classic",
+    "mobileCoverMode": "mixed",
+    "coverBoxOpacity": 91,
+    "bannerOverlay": 0,
+    "revealStyle": "soft",
+    "studioName": "",
+    "brandMode": "text",
+    "logoPath": "",
+    "accentColor": "#a58d63",
+    "backgroundColor": "#f5f2ec",
+    "textColor": "#2f2c28"
+  },
+  "social": {
+    "title": "",
+    "description": "",
+    "imageSource": "hero",
+    "cropX": 50,
+    "cropY": 50,
+    "zoom": 100,
+    "customPath": "",
+    "publicUrl": "https://auradigitaljal.com/yamileth/",
+    "imagePath": "og-preview.jpg"
+  },
+  "event": {
+    "title": "Yamileth ",
+    "date": "2026-12-26",
+    "heroEyebrow": "Xv años",
+    "subtitle": "sesión pre xv",
+    "description": "Gracias por ser parte de esta historia.",
+    "heroX": 50,
+    "heroY": 44,
+    "heroPath": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-001-e3ece4e05b61eeb2.jpg"
+  },
+  "sectionOrder": [
+    "getting-ready",
+    "misa",
+    "recepcion",
+    "vals",
+    "fiesta",
+    "videos"
+  ],
+  "sections": [
+    {
+      "id": "getting-ready",
+      "label": "Yamileth Xv años",
+      "title": "Sesión previa ",
+      "enabled": true,
+      "x": 50,
+      "y": 36,
+      "layout": "editorial",
+      "highlightsEnabled": true,
+      "highlightsCount": 6,
+      "galleryDisplay": "expanded",
+      "bannerPath": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-002-785a79e49ed792e6.jpg"
+    },
+    {
+      "id": "misa",
+      "label": "Misa",
+      "title": "La Ceremonia",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "editorial",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    },
+    {
+      "id": "recepcion",
+      "label": "Recepción",
+      "title": "La Recepción",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "masonry",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    },
+    {
+      "id": "vals",
+      "label": "Vals",
+      "title": "Nuestro Vals",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "carousel",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    },
+    {
+      "id": "fiesta",
+      "label": "Fiesta",
+      "title": "La Fiesta",
+      "enabled": false,
+      "x": 50,
+      "y": 50,
+      "layout": "masonry",
+      "highlightsEnabled": false,
+      "highlightsCount": 6,
+      "galleryDisplay": "manual",
+      "bannerPath": ""
+    }
+  ],
+  "photos": [
+    {
+      "id": "pmxyzh6062",
+      "name": "_DSC8847 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-003-acd181d226ffaeec.jpg"
+    },
+    {
+      "id": "pmxyzh5ru1",
+      "name": "_DSC8854 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-004-3d4f0d9ef9b09dea.jpg"
+    },
+    {
+      "id": "pmxyzh6993",
+      "name": "_DSC8858 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-005-78e80d4bd199ef20.jpg"
+    },
+    {
+      "id": "pmxyzh6hd4",
+      "name": "_DSC8866 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-006-257e6186f36988fb.jpg"
+    },
+    {
+      "id": "pmxyzh6qh5",
+      "name": "_DSC8868 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-007-41207b916d45f2eb.jpg"
+    },
+    {
+      "id": "pmxyzh7016",
+      "name": "_DSC8871 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-008-de45fe321b007fb7.jpg"
+    },
+    {
+      "id": "pmxyzh79q7",
+      "name": "_DSC8876 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-009-e16eb199e8ce2dbe.jpg"
+    },
+    {
+      "id": "pmxyzh7hm8",
+      "name": "_DSC8879 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3333,
+      "height": 5000,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-010-a6ea5ecf69e0edd7.jpg"
+    },
+    {
+      "id": "pmxyzh7rg9",
+      "name": "_DSC8884 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3677,
+      "height": 5516,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-011-66f4263164474264.jpg"
+    },
+    {
+      "id": "pmxyzh80za",
+      "name": "_DSC8901 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-012-ae0fc5adc18c1789.jpg"
+    },
+    {
+      "id": "pmxyzh8alb",
+      "name": "_DSC8919 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-013-dd48fb46d3ed6da5.jpg"
+    },
+    {
+      "id": "pmxyzh8lic",
+      "name": "_DSC8926 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-014-d55e1aaa9b54b672.jpg"
+    },
+    {
+      "id": "pmxyzh8uid",
+      "name": "_DSC8960 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-015-ad11f8563e0750b2.jpg"
+    },
+    {
+      "id": "pmxyzh94ce",
+      "name": "_DSC8970 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-016-fd9aa09613f5df81.jpg"
+    },
+    {
+      "id": "pmxyzh9dqf",
+      "name": "_DSC8984 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-017-8d5004effc93dbcd.jpg"
+    },
+    {
+      "id": "pmxyzh9nkg",
+      "name": "_DSC8988 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5502,
+      "height": 3668,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-001-e3ece4e05b61eeb2.jpg"
+    },
+    {
+      "id": "pmxyzh9xfh",
+      "name": "_DSC9008 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5568,
+      "height": 3712,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-018-34e6be24aec9d5a9.jpg"
+    },
+    {
+      "id": "pmxyzha8ii",
+      "name": "_DSC9022 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-019-7a85802e783217ef.jpg"
+    },
+    {
+      "id": "pmxyzhaj7j",
+      "name": "_DSC9028 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-020-e2e5ad8b91ea43c0.jpg"
+    },
+    {
+      "id": "pmxyzhar7k",
+      "name": "_DSC9034 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3249,
+      "height": 4873,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-021-056988fab27f7449.jpg"
+    },
+    {
+      "id": "pmxyzhb0ol",
+      "name": "_DSC9050 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3412,
+      "height": 5118,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-022-4e6a84387f30ef91.jpg"
+    },
+    {
+      "id": "pmxyzhbaem",
+      "name": "_DSC9066 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3620,
+      "height": 5430,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-023-e6cfb85ac2d6d3d4.jpg"
+    },
+    {
+      "id": "pmxyzhbh6n",
+      "name": "_DSC9070 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 5252,
+      "height": 3501,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-024-3ce986eed8fb3de1.jpg"
+    },
+    {
+      "id": "pmxyzhbpso",
+      "name": "_DSC9074 copia 1.jpg",
+      "section": "getting-ready",
+      "width": 3712,
+      "height": 5568,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-025-5a6f90e2c1dd8c90.jpg"
+    },
+    {
+      "id": "pmxyzhbvrp",
+      "name": "_DSC9108 copia.jpg",
+      "section": "getting-ready",
+      "width": 3506,
+      "height": 5259,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-026-9fff5783d12bd7db.jpg"
+    },
+    {
+      "id": "pmxyzhc17q",
+      "name": "_DSC9108 copia11.jpg",
+      "section": "getting-ready",
+      "width": 5259,
+      "height": 3506,
+      "focusX": 50,
+      "focusY": 50,
+      "fit": "cover",
+      "path": "https://fotos-prueba.auradigitaljal.com/galerias/yamileth/assets/img-002-785a79e49ed792e6.jpg"
+    }
+  ],
+  "videos": {
+    "enabled": true,
+    "eyebrow": "PELÍCULA",
+    "title": "Videos del evento",
+    "items": [],
+    "urls": []
+  },
+  "music": {
+    "enabled": false,
+    "path": "",
+    "name": "",
+    "title": "",
+    "artist": "",
+    "playerVisible": true,
+    "autostart": false,
+    "loop": true
+  },
+  "download": {
+    "enabled": false,
+    "url": ""
+  }
+}
